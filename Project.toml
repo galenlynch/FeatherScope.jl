@@ -17,7 +17,7 @@ VideoIO = "d6d074c3-1acf-5d4c-9a43-ef38773959a2"
 [compat]
 GaussianMixtures = "0.3"
 Images = "0.22 - 0.26"
-MAT = "0.8 - 0.11"
+MAT = "0.8 - 0.11, 0.12"
 SignalIndices = "0.1.1"
 VideoIO = "0.6 - 1"
 julia = "1.10"
